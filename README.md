@@ -15,8 +15,7 @@ This project demonstrates real-world full stack development with authentication,
 - 🎥 Generate UGC-style ad videos and images from user prompts  
 - 🔐 Secure authentication and user management  
 - 🤖 AI-based script and content generation using Google Gemini API  
-- 🗄️ PostgreSQL database integration  
-- 📧 Email notifications using SMTP  
+- 🗄️ PostgreSQL database integration   
 - ⚙️ Background job handling using Inngest  
 - 📊 Error tracking and monitoring using Sentry  
 - 🔗 REST API-based backend architecture  
@@ -88,10 +87,11 @@ Create a `.env` file in the root directory and add:
 ```env
 GEMINI_API_KEY=your_gemini_api_key
 DATABASE_URL=your_postgresql_url
-CLERK_API_KEY=your_clerk_api_key
+CLERK_PUBLISHABLE_KEY=your_clerk_api_key
+CLERK_SECRET_KEY=your_secret_key
+CLERK_WEBHOOK_SIGNING_KEY=your_cleark_webhook_signing_key
 SENTRY_DSN=your_sentry_dsn
-SMTP_USER=your_email
-SMTP_PASS=your_password
+CLOUDINARY_URL=your_cloudinary_url
 ```
 
 ---
